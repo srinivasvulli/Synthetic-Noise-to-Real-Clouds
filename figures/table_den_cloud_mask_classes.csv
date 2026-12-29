@@ -1,0 +1,19 @@
+months,class,labelled_pixels,share_of_all,flagged_pixels,share_of_flagged,fraction_flagged
+near-clear months (cloud < 5%),Impervious,2574389,0.0680,44129,0.2424,0.0171
+near-clear months (cloud < 5%),Agriculture,1970467,0.0520,7535,0.0414,0.0038
+near-clear months (cloud < 5%),Forest/veg.,18772988,0.4956,41477,0.2278,0.0022
+near-clear months (cloud < 5%),Wetlands,539727,0.0142,6020,0.0331,0.0112
+near-clear months (cloud < 5%),Soil,10793226,0.2849,77362,0.4249,0.0072
+near-clear months (cloud < 5%),Water,3229898,0.0853,5556,0.0305,0.0017
+cloudy months (cloud >= 20%),Impervious,436745,0.0714,338859,0.0912,0.7759
+cloudy months (cloud >= 20%),Agriculture,239264,0.0391,123508,0.0332,0.5162
+cloudy months (cloud >= 20%),Forest/veg.,3060873,0.5002,1790214,0.4816,0.5849
+cloudy months (cloud >= 20%),Wetlands,62369,0.0102,43313,0.0117,0.6945
+cloudy months (cloud >= 20%),Soil,1782094,0.2912,1118602,0.3009,0.6277
+cloudy months (cloud >= 20%),Water,537995,0.0879,302645,0.0814,0.5625
+all months,Impervious,3263876,0.0671,424607,0.0977,0.1301
+all months,Agriculture,2300659,0.0473,137294,0.0316,0.0597
+all months,Forest/veg.,23608369,0.4857,1985583,0.4568,0.0841
+all months,Wetlands,788161,0.0162,87468,0.0201,0.1110
+all months,Soil,14415116,0.2965,1373437,0.3160,0.0953
+all months,Water,4235205,0.0871,338251,0.0778,0.0799

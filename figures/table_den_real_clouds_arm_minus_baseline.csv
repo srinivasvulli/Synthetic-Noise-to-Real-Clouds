@@ -1,0 +1,25 @@
+metric,comparison,n_sites,mean_diff,ci95,p_t,p_t_holm,p_wilcoxon,sites_lower
+false-transition rate,aleatoric - baseline,21,-0.0010,0.0148,0.8864,1.0000,0.9187,12/21
+false-transition rate,epistemic - baseline,21,-0.0352,0.0120,0.0000,0.0001,0.0000,21/21
+false-transition rate,combined - baseline,21,-0.0267,0.0140,0.0007,0.0162,0.0002,19/21
+false-transition rate,mcdropout - baseline,21,-0.0000,0.0001,0.6801,1.0000,0.1373,14/21
+accuracy,aleatoric - baseline,21,-0.0110,0.0199,0.2637,1.0000,0.0502,17/21
+accuracy,epistemic - baseline,21,+0.0293,0.0171,0.0019,0.0324,0.0009,3/21
+accuracy,combined - baseline,21,+0.0179,0.0189,0.0619,0.9287,0.0290,4/21
+accuracy,mcdropout - baseline,21,+0.0000,0.0001,0.9846,1.0000,0.7938,10/21
+NLL,aleatoric - baseline,21,+0.0256,0.0507,0.3036,1.0000,0.2290,9/21
+NLL,epistemic - baseline,21,-0.1123,0.0621,0.0012,0.0250,0.0000,21/21
+NLL,combined - baseline,21,-0.0996,0.0565,0.0015,0.0270,0.0001,19/21
+NLL,mcdropout - baseline,21,+0.0000,0.0001,0.7871,1.0000,0.4733,15/21
+ECE,aleatoric - baseline,21,+0.0115,0.0229,0.3088,1.0000,0.2428,8/21
+ECE,epistemic - baseline,21,-0.0135,0.0225,0.2261,1.0000,0.4733,10/21
+ECE,combined - baseline,21,-0.0202,0.0231,0.0832,1.0000,0.1373,12/21
+ECE,mcdropout - baseline,21,-0.0000,0.0000,0.3380,1.0000,0.5854,11/21
+Brier,aleatoric - baseline,21,+0.0206,0.0248,0.0987,1.0000,0.1373,8/21
+Brier,epistemic - baseline,21,-0.0392,0.0183,0.0002,0.0055,0.0000,21/21
+Brier,combined - baseline,21,-0.0353,0.0196,0.0013,0.0252,0.0004,18/21
+Brier,mcdropout - baseline,21,+0.0000,0.0001,0.7541,1.0000,0.6091,14/21
+transition recall,aleatoric - baseline,21,-0.0060,0.0215,0.5671,1.0000,0.9187,12/21
+transition recall,epistemic - baseline,21,-0.0344,0.0192,0.0013,0.0252,0.0012,18/21
+transition recall,combined - baseline,21,-0.0327,0.0206,0.0035,0.0558,0.0029,17/21
+transition recall,mcdropout - baseline,21,+0.0001,0.0003,0.4456,1.0000,0.9405,11/21

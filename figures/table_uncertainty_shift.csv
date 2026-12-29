@@ -1,0 +1,19 @@
+uncertainty,condition,arm,cloudy_minus_clear,ci95,p_one_sample_t
+total,Synthetic clouds (50% cover),baseline,+0.0839,0.0693,0.0282
+total,Synthetic clouds (50% cover),aleatoric,+0.0460,0.0533,0.0744
+total,Synthetic clouds (50% cover),epistemic,+0.1247,0.0483,0.0020
+total,Synthetic clouds (50% cover),combined,+0.0926,0.0320,0.0013
+total,Real clouds Asia West,baseline,-0.1792,0.0674,0.0018
+total,Real clouds Asia West,aleatoric,-0.0692,0.2383,0.4652
+total,Real clouds Asia West,epistemic,-0.1453,0.0315,0.0002
+total,Real clouds Asia West,combined,-0.0791,0.1017,0.0970
+total,Real clouds Africa,baseline,-0.2291,0.0859,0.0018
+total,Real clouds Africa,aleatoric,-0.1442,0.2489,0.1830
+total,Real clouds Africa,epistemic,-0.1991,0.0269,0.0000
+total,Real clouds Africa,combined,-0.1556,0.0842,0.0068
+epistemic,Synthetic clouds (50% cover),epistemic,+0.0323,0.0201,0.0111
+epistemic,Synthetic clouds (50% cover),combined,+0.0236,0.0202,0.0315
+epistemic,Real clouds Asia West,epistemic,+0.0419,0.0248,0.0093
+epistemic,Real clouds Asia West,combined,+0.0461,0.0253,0.0072
+epistemic,Real clouds Africa,epistemic,+0.0183,0.0293,0.1583
+epistemic,Real clouds Africa,combined,+0.0232,0.0161,0.0164

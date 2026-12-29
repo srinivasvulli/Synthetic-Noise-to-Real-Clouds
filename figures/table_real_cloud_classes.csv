@@ -1,0 +1,7 @@
+region,arm,class_changed_frac,confidence_clear,confidence_cloudy
+asiaWest,baseline,0.491 ± 0.063,0.703 ± 0.045,0.779 ± 0.064
+asiaWest,epistemic,0.418 ± 0.031,0.658 ± 0.022,0.707 ± 0.018
+asiaWest,combined,0.410 ± 0.062,0.677 ± 0.020,0.703 ± 0.030
+africa,baseline,0.490 ± 0.067,0.679 ± 0.041,0.764 ± 0.058
+africa,epistemic,0.446 ± 0.036,0.629 ± 0.009,0.688 ± 0.018
+africa,combined,0.458 ± 0.036,0.639 ± 0.031,0.684 ± 0.030

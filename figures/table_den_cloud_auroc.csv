@@ -1,0 +1,11 @@
+arm,uncertainty,cloud_AUROC
+baseline,total,0.551 ± 0.027
+baseline,aleatoric,0.551 ± 0.027
+aleatoric,total,0.558 ± 0.031
+aleatoric,aleatoric,0.558 ± 0.031
+epistemic,total,0.556 ± 0.010
+epistemic,aleatoric,0.558 ± 0.008
+epistemic,epistemic,0.544 ± 0.021
+combined,total,0.557 ± 0.005
+combined,aleatoric,0.556 ± 0.004
+combined,epistemic,0.556 ± 0.028

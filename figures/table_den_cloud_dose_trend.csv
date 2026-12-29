@@ -1,0 +1,23 @@
+arm,metric,n_sites,median_spearman_rho,p_wilcoxon,sites_rising
+baseline,false-transition rate,18,+0.500,0.0276,12/18
+baseline,transition recall,18,-0.150,0.9478,8/18
+baseline,accuracy,18,-0.200,0.3194,8/18
+baseline,mean confidence,18,-0.500,0.0136,4/18
+baseline,total uncertainty,18,+0.500,0.0155,14/18
+aleatoric,false-transition rate,18,+0.500,0.0101,15/18
+aleatoric,transition recall,18,+0.500,0.0968,12/18
+aleatoric,accuracy,18,-0.250,0.6005,8/18
+aleatoric,mean confidence,18,-0.350,0.0146,4/18
+aleatoric,total uncertainty,18,+0.500,0.0098,13/18
+epistemic,false-transition rate,18,+0.150,0.3589,10/18
+epistemic,transition recall,18,+0.150,0.6780,9/18
+epistemic,accuracy,18,+0.000,0.7433,9/18
+epistemic,mean confidence,18,-0.450,0.0059,3/18
+epistemic,total uncertainty,18,+0.450,0.0069,12/18
+epistemic,epistemic uncertainty,18,+0.450,0.0068,15/18
+combined,false-transition rate,18,+0.400,0.0362,14/18
+combined,transition recall,18,-0.200,0.7397,7/18
+combined,accuracy,18,+0.050,0.8765,9/18
+combined,mean confidence,18,-0.400,0.0465,6/18
+combined,total uncertainty,18,+0.350,0.0112,13/18
+combined,epistemic uncertainty,18,+0.500,0.0024,15/18

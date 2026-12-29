@@ -1,0 +1,49 @@
+condition,metric,comparison,mean_diff,ci95,relative,p,p_holm,repeats_lower
+clean,mIoU,aleatoric - baseline,-0.0065,0.0218,-2%,0.4533,1.0000,3/5
+clean,mIoU,epistemic - baseline,+0.0063,0.0137,+2%,0.2748,1.0000,1/5
+clean,mIoU,combined - baseline,+0.0105,0.0170,+3%,0.1625,1.0000,1/5
+clean,OA,aleatoric - baseline,-0.0173,0.0307,-2%,0.1939,1.0000,3/5
+clean,OA,epistemic - baseline,+0.0177,0.0173,+3%,0.0468,0.8890,0/5
+clean,OA,combined - baseline,+0.0088,0.0208,+1%,0.3044,1.0000,1/5
+clean,ECE,aleatoric - baseline,+0.0259,0.0658,+36%,0.3362,1.0000,2/5
+clean,ECE,epistemic - baseline,-0.0366,0.0437,-51%,0.0806,1.0000,4/5
+clean,ECE,combined - baseline,-0.0272,0.0552,-38%,0.2424,1.0000,3/5
+clean,NLL,aleatoric - baseline,+0.0383,0.1183,+4%,0.4196,1.0000,2/5
+clean,NLL,epistemic - baseline,-0.0800,0.0816,-8%,0.0529,0.8992,5/5
+clean,NLL,combined - baseline,-0.0665,0.1025,-7%,0.1461,1.0000,3/5
+clean,Transition precision,aleatoric - baseline,-0.0100,0.0277,-8%,0.3721,1.0000,3/5
+clean,Transition precision,epistemic - baseline,+0.0298,0.0126,+24%,0.0028,0.0680,0/5
+clean,Transition precision,combined - baseline,+0.0153,0.0235,+12%,0.1453,1.0000,1/5
+clean,Transition recall,aleatoric - baseline,-0.0256,0.0319,-13%,0.0901,1.0000,4/5
+clean,Transition recall,epistemic - baseline,-0.0156,0.0100,-8%,0.0125,0.2746,5/5
+clean,Transition recall,combined - baseline,-0.0234,0.0233,-12%,0.0500,0.8992,5/5
+clean,Transition F1,aleatoric - baseline,-0.0157,0.0127,-10%,0.0268,0.5356,5/5
+clean,Transition F1,epistemic - baseline,+0.0145,0.0103,+10%,0.0174,0.3652,0/5
+clean,Transition F1,combined - baseline,+0.0028,0.0165,+2%,0.6662,1.0000,2/5
+clean,False-transition rate,aleatoric - baseline,-0.0040,0.0300,-5%,0.7275,1.0000,2/5
+clean,False-transition rate,epistemic - baseline,-0.0221,0.0107,-29%,0.0046,0.1047,5/5
+clean,False-transition rate,combined - baseline,-0.0186,0.0189,-24%,0.0527,0.8992,5/5
+clouds0.5,mIoU,aleatoric - baseline,-0.0006,0.0375,-0%,0.9642,1.0000,3/5
+clouds0.5,mIoU,epistemic - baseline,+0.0313,0.0662,+16%,0.2590,1.0000,1/5
+clouds0.5,mIoU,combined - baseline,+0.0208,0.0150,+11%,0.0184,0.4425,0/5
+clouds0.5,OA,aleatoric - baseline,-0.0008,0.0243,-0%,0.9304,1.0000,3/5
+clouds0.5,OA,epistemic - baseline,+0.0251,0.0647,+4%,0.3421,1.0000,1/5
+clouds0.5,OA,combined - baseline,+0.0198,0.0219,+3%,0.0661,1.0000,0/5
+clouds0.5,ECE,aleatoric - baseline,-0.0505,0.1973,-20%,0.5168,1.0000,3/5
+clouds0.5,ECE,epistemic - baseline,-0.0671,0.1036,-27%,0.1466,1.0000,4/5
+clouds0.5,ECE,combined - baseline,-0.0697,0.0770,-28%,0.0658,1.0000,4/5
+clouds0.5,NLL,aleatoric - baseline,-0.0079,0.5053,-1%,0.9675,1.0000,3/5
+clouds0.5,NLL,epistemic - baseline,-0.2829,0.3533,-20%,0.0903,1.0000,4/5
+clouds0.5,NLL,combined - baseline,-0.2663,0.3162,-19%,0.0796,1.0000,4/5
+clouds0.5,Transition precision,aleatoric - baseline,-0.0029,0.0092,-4%,0.4309,1.0000,3/5
+clouds0.5,Transition precision,epistemic - baseline,+0.0062,0.0169,+9%,0.3683,1.0000,2/5
+clouds0.5,Transition precision,combined - baseline,+0.0019,0.0118,+3%,0.6862,1.0000,3/5
+clouds0.5,Transition recall,aleatoric - baseline,-0.0024,0.0389,-2%,0.8747,1.0000,3/5
+clouds0.5,Transition recall,epistemic - baseline,-0.0137,0.0145,-14%,0.0597,1.0000,4/5
+clouds0.5,Transition recall,combined - baseline,-0.0228,0.0269,-24%,0.0777,1.0000,5/5
+clouds0.5,Transition F1,aleatoric - baseline,-0.0027,0.0139,-4%,0.6160,1.0000,3/5
+clouds0.5,Transition F1,epistemic - baseline,-0.0007,0.0130,-1%,0.8905,1.0000,3/5
+clouds0.5,Transition F1,combined - baseline,-0.0073,0.0138,-9%,0.2136,1.0000,4/5
+clouds0.5,False-transition rate,aleatoric - baseline,+0.0015,0.0342,+2%,0.9071,1.0000,2/5
+clouds0.5,False-transition rate,epistemic - baseline,-0.0168,0.0209,-23%,0.0902,1.0000,5/5
+clouds0.5,False-transition rate,combined - baseline,-0.0196,0.0228,-27%,0.0760,1.0000,5/5
